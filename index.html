@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моята автобиография — Николай Светославов Стефанов</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <p class="subtitle">12. „б“ клас • Специалност „Програмиране на изкуствен интелект“</p>
+            <h1>Николай Светославов Стефанов</h1>
+            <nav aria-label="Основна навигация">
+                <ul class="nav-list">
+                    <li><a href="#about">За мен</a></li>
+                    <li><a href="#education">Образование</a></li>
+                    <li><a href="#skills">Умения</a></li>
+                    <li><a href="#projects">Проекти</a></li>
+                    <li><a href="#contact">Контакт</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about" class="card">
+            <h2>За мен</h2>
+            <p>
+                Аз съм ученик в 12. „б“ клас и изучавам специалност „Програмиране на изкуствен интелект“.
+                Интересувам се от уеб разработка, алгоритми и практическо приложение на машинното обучение в учебни и реални проекти.
+                Стремя се да пиша чист, подреден код и постоянно да надграждам знанията си с нови езици и инструменти.
+            </p>
+        </section>
+
+        <section id="education" class="card">
+            <h2>Образование</h2>
+            <article class="edu-item">
+                <h3>Средно образование — 12. „б“ клас</h3>
+                <p><strong>Специалност:</strong> Програмиране на изкуствен интелект</p>
+                <p><strong>Основни направления:</strong> Интернет програмиране (HTML, CSS, JavaScript), програмиране на Python, структури от данни, основи на изкуствения интелект и работа с бази данни.</p>
+            </article>
+        </section>
+
+        <section id="skills" class="card">
+            <h2>Умения</h2>
+            <div class="toolset">
+                <section>
+                    <h3>Езици</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>Python</li>
+                        <li data-level="learning">JavaScript</li>
+                    </ul>
+                </section>
+                <section>
+                    <h3>Инструменти</h3>
+                    <ul>
+                        <li>Visual Studio Code</li>
+                        <li>Git и GitHub</li>
+                        <li>Chrome DevTools</li>
+                        <li data-level="learning">PyTorch / scikit-learn</li>
+                    </ul>
+                </section>
+            </div>
+        </section>
+
+        <section id="projects" class="card">
+            <h2>Проекти</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Класификатор на език за програмиране</h3>
+                        <span class="badge">Учебна идея</span>
+                    </div>
+                    <p>
+                        Учебен ИИ проект за автоматично разпознаване на езика за програмиране по кратки учебни примери на код (например Python, JavaScript или C++), използващ токенизация и текстова класификация.
+                    </p>
+                    <p><strong>Технологии:</strong> Python, scikit-learn, TF-IDF</p>
+                    <div class="io-example">
+                        <p><strong>Примерен вход:</strong> <code>def greet(name): return f"Здравей, {name}"</code></p>
+                        <p><strong>Очакван резултат:</strong> <code>Python (увереност: 96%)</code></p>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Личен сайт-автобиография</h3>
+                        <span class="badge badge-done">Реализиран</span>
+                    </div>
+                    <p>
+                        Едностраничен адаптивен уебсайт със семантична HTML структура, вътрешна навигация между секциите, CSS Flexbox подредба и интерактивен контактен формуляр с валидация.
+                    </p>
+                    <p><strong>Технологии:</strong> HTML5, CSS3 (Flexbox, Media Queries)</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="card">
+            <h2>Контакт</h2>
+            <p class="form-note">Учебен формуляр за обратна връзка (изпраща данните чрез GET към <code>demo.html</code>).</p>
+            <form method="get" action="demo.html" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Име</label>
+                    <input type="text" id="name" name="name" placeholder="Вашето име" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Имейл</label>
+                    <input type="email" id="email" name="email" placeholder="alex@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="technology">Интерес към технология</label>
+                    <select id="technology" name="technology" required>
+                        <option value="">Изберете...</option>
+                        <option value="JavaScript">JavaScript</option>
+                        <option value="Python">Python</option>
+                        <option value="Друга">Друга</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Съобщение</label>
+                    <textarea id="message" name="message" rows="4" minlength="10" maxlength="300" placeholder="Напишете кратко съобщение (от 10 до 300 символа)..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Изпрати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Николай Светославов Стефанов — 12. „б“ клас, Програмиране на изкуствен интелект</p>
+        </div>
+    </footer>
+</body>
+
+</html>
